@@ -42,3 +42,5 @@ The function will return `null` if the card type can't be determined.
 ```javascript
 $.formance.creditCardType('4242 4242 4242 4242') // 'visa'
 ```
+
+Make sure to read about the [credit card autocomplete recommendations](https://github.com/omarshammas/jquery.formance/wiki/Credit-Card-Autocomplete-Recommendations).
