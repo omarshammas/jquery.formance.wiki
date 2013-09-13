@@ -7,6 +7,8 @@ Client side validation is not sufficient in any project because the javascript c
 For more information checkout:
 
 * [Getting Started](https://github.com/omarshammas/jquery.formance/wiki/Getting-Started)
+* [Contributing](https://github.com/omarshammas/jquery.formance/wiki/Contributing)
+
 
 ## Fields
 
