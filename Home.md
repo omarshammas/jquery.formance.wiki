@@ -9,6 +9,7 @@ For more information checkout:
 * [Getting Started](https://github.com/omarshammas/jquery.formance/wiki/Getting-Started)
 * [Contributing](https://github.com/omarshammas/jquery.formance/wiki/Contributing)
 * [Credit Card Autocomplete Recommendations](https://github.com/omarshammas/jquery.formance/wiki/Credit-Card-Autocomplete-Recommendations)
+* [Mobile Recommendations](https://github.com/omarshammas/jquery.formance/wiki/Mobile-Recommendations)
 * [Setup Project](https://github.com/omarshammas/jquery.formance/wiki/Setup-Project)
 * [Why is the folder called src/zfields](https://github.com/omarshammas/jquery.formance/wiki/Why-is-the-folder-called-src-zfields)
 
