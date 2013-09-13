@@ -8,6 +8,7 @@ For more information checkout:
 
 * [Getting Started](https://github.com/omarshammas/jquery.formance/wiki/Getting-Started)
 * [Contributing](https://github.com/omarshammas/jquery.formance/wiki/Contributing)
+* [Credit Card Autocomplete Recommendations](https://github.com/omarshammas/jquery.formance/wiki/Credit-Card-Autocomplete-Recommendations)
 
 
 ## Fields
