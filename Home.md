@@ -1,3 +1,13 @@
+Formance.js is bringing romance back .... to forms. 
+
+A general purpose library for formatting and validating form fields, based on / inspired by Stripe's jQuery.payment library.
+
+Client side validation is not sufficient in any project because the javascript can be bypassed and people can submit requests directly to the server. However, that doesn't mean client side validation should be forgotten. This library is for those who care about the user experience.
+
+For more information checkout:
+
+* [Getting Started](https://github.com/omarshammas/jquery.formance/wiki/Getting-Started)
+
 ## Fields
 
 * [Credit Card CVC](https://github.com/omarshammas/jquery.formance/wiki/Credit-Card-CVC)
