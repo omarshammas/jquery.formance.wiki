@@ -1,5 +1,3 @@
-## Mobile recommendations
-
 We recommend you set the `pattern` attribute which will cause the numeric keyboard to be displayed on mobiles:
 
 ``` html
