@@ -1,0 +1,1 @@
+src/fields` was renamed to `src/zfields` to ensure that `jquery.formance.coffee` is compiled first when concatenating all fields otherwise the fields would not be able to access `$.fn.formance`.
