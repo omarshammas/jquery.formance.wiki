@@ -22,3 +22,6 @@ $("<input value='05 / 20' />").formance('validate_credit_card_expiry');      // 
 $("<input value='05 / 2020' />").formance('validate_credit_card_expiry');   // true
 $("<input value='05 / 1900' />").formance('validate_credit_card_expiry');   // false
 $("<input value='mm / 20' />").formance('validate_credit_card_expiry');    // false
+```
+
+Make sure to read about the [credit card autocomplete recommendations](https://github.com/omarshammas/jquery.formance/wiki/Credit-Card-Autocomplete-Recommendations).
