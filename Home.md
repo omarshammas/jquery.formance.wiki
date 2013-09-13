@@ -10,5 +10,5 @@
 * [Ontario Driver's License Number](https://github.com/omarshammas/jquery.formance/wiki/Ontario-Driver's-License-Number)
 * [Ontario Outdoors Card Number](https://github.com/omarshammas/jquery.formance/wiki/Ontario-Outdoors-Card-Number)
 * [Ontario Photo Health Card Number](https://github.com/omarshammas/jquery.formance/wiki/Ontario-Photo-Health-Card-Number)
-* [Phone Number (US & Canada)](https://github.com/omarshammas/jquery.formance/wiki/Phone-Number-US-&-Canada)
+* [Phone Number (US & Canada)](https://github.com/omarshammas/jquery.formance/wiki/Phone-Number-%28US-%26-Canada%29)
 * [Postal Code (Canada)](https://github.com/omarshammas/jquery.formance/wiki/Postal-Code-Canada)
