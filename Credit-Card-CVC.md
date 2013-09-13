@@ -20,3 +20,5 @@ $("<input value='123' data-credit_card_type='amex' />").formance('validate_credi
 $("<input value='1234' data-credit_card_type='amex' />").formance('validate_credit_card_cvc');   // true
 $("<input value='12345' />").formance('validate_credit_card_cvc');      // false
 ```
+
+Make sure to read about the [credit card autocomplete recommendations](https://github.com/omarshammas/jquery.formance/wiki/Credit-Card-Autocomplete-Recommendations).
