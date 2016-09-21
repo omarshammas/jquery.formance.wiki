@@ -7,7 +7,7 @@ Formats the credit card cvc:
 $('input.credit_card_cvc').formance('format_credit_card_cvc');
 ```
 
-Validates the credit card cvc:
+Validates the [credit card](http://www.vantageacceptance.com/credit-card-debt/) cvc:
 
 * Validates number length between 3 and 4
 * Validates numbers
