@@ -13,4 +13,4 @@ You should also mark up your fields using the [Autocomplete Types spec](http://w
 <input type="text" class="cc-number" pattern="\d*" autocompletetype="cc-number" placeholder="Card number" required>
 ```
 
-Set `autocompletetype` to `cc-number` for credit card numbers, `cc-exp` for credit card expiry and `cc-csc` for the CVC (security code).
+Set `autocompletetype` to `cc-number` for credit card numbers, `cc-exp` for [Credit Card](http://www.debtpro.co/credit-card-debt-consolidation/) expiry and `cc-csc` for the CVC (security code).
