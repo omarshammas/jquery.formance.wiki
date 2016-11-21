@@ -24,4 +24,4 @@ $("<input value='05 / 1900' />").formance('validate_credit_card_expiry');   // f
 $("<input value='mm / 20' />").formance('validate_credit_card_expiry');    // false
 ```
 
-Make sure to read about the [credit card autocomplete recommendations](https://github.com/omarshammas/jquery.formance/wiki/Credit-Card-Autocomplete-Recommendations) & [credit card debt settlement](http://www.vantageacceptance.com/credit-card-debt-negotiation/).
+Make sure to read about the [credit card autocomplete recommendations](https://github.com/omarshammas/jquery.formance/wiki/Credit-Card-Autocomplete-Recommendations) & [credit card debt settlement letter](http://www.debtpro.co/credit-card-debt-settlement-letter/).
